@@ -21,10 +21,10 @@ Planejamento:
 Classes:
 
     BlocoDeNotas:
-
+        Onde se localiza a main. Engloba a criação do caminho onde será salvo o arquivo .txt e a verificação de sua existência prévia. Engloba também a outras classes: Edita; Menu; salvar.
 
     BlocoDeNotasInterface:
-
+        Trata-se da interface. Aparência da janela, visualmente e estruturalmente editável.  
 
     Blocoindiv:
 
