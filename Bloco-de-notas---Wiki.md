@@ -41,6 +41,8 @@ Classes:
     NovaAnotacao:
         Quando verificou-se a não existência de um bloco de anotação com o nome do usuário escrito se abre a janela responsável pela criação de uma anotação. Antes dela não se chega a aparecer o menu de opções.
 
+    Procura:
+        Classe onde ocorre a busca seja pelo nome, pela meta-tag ou pela data de modificação da anotação. Esta classe usa o método de StringTokenizer que ler cada string de um arquivo. Comparando-se as strings lidas com o que se queira é quese completa a busca.
 
 Evolução:
     O projeto pode evoluir e ser aperfeiçoado a fim de ter mais opções de formato de arquivo 
@@ -48,3 +50,7 @@ para o bloco por exemplo .pdf e outros. A interface é bastante flexível, poden
 vez mais modernos. O recurso de associar dois ou mais blocos (de usuários diferentes) pode ser também acionado
 A fim de ver mais de uma anotação por vez. A criação de sistema de proteção para acesso a visualização ou edição
 de um bloco pode ser outra opção de evolução para o projeto.
+
+Vídeo do Projeto:
+
+https://drive.google.com/open?id=0B4sv8yZW6mEVYTE2clgzWkIxUDA
