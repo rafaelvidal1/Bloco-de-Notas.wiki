@@ -40,3 +40,8 @@ Classes:
 
     NovaAnotacao:
         Quando verificou-se a não existência de um bloco de anotação com o nome do usuário escrito se abre a janela responsável pela criação de uma anotação. Antes dela não se chega a aparecer o menu de opções.
+
+
+Evolução:
+    O projeto pode evoluir e ser aperfeiçoado a fim de ter mais opções de formato de arquivo para o bloco
+por exemplo .pdf 
