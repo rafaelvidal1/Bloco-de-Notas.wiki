@@ -24,18 +24,19 @@ Classes:
         Onde se localiza a main. Engloba a criação do caminho onde será salvo o arquivo .txt e a verificação de sua existência prévia. Engloba também a outras classes: Edita; Menu; salvar.
 
     BlocoDeNotasInterface:
-        Trata-se da interface. Aparência da janela, visualmente e estruturalmente editável.  
+        Trata-se da interface. Aparência da janela, visualmente e estruturalmente editável. 
 
     Blocoindiv:
-
+        Classe responsável pela formação estrutural de um arquivo .txt individualmente. Onde se captura a data e hora de criação/modificação do arquivo, salvando a informação no próprio arquivo. 
 
     Editar:
-
+        Iniciada quando se escolhe a opção "Editar" no menu de opções. A classe abre uma anotação já existente para ser editada. Nela há duas opções: Visualizar a anotação, permitindo continua-la ou mesmo corrigi-la; Sem visualizar, reescrever a anotação, descartando edições passadas.
 
     EscreverNoBloco:
-
+        Responsável pela primeira escrita no arquivo de anotação. Classe integrada à interface, possibilitando o usuário escrever no bloco.
 
     Menu:
-
+        Quando verificou-se a existência de um bloco de anotação com o nome do usuário escrito a classe "Menu" opera. Trata-se de uma interface que possibilita o usuário Apagar, Editar ou Salvar sua anotação.
 
     NovaAnotacao:
+        Quando verificou-se a não existência de um bloco de anotação com o nome do usuário escrito se abre a janela responsável pela criação de uma anotação. Antes dela não se chega a aparecer o menu de opções.
