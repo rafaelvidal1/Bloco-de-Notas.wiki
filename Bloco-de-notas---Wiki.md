@@ -44,4 +44,7 @@ Classes:
 
 Evolução:
     O projeto pode evoluir e ser aperfeiçoado a fim de ter mais opções de formato de arquivo 
-para o bloco por exemplo .pdf 
+para o bloco por exemplo .pdf e outros. A interface é bastante flexível, podendo se obter aspectos cada
+vez mais modernos. O recurso de associar dois ou mais blocos (de usuários diferentes) pode ser também acionado
+A fim de ver mais de uma anotação por vez. A criação de sistema de proteção para acesso a visualização ou edição
+de um bloco pode ser outra opção de evolução para o projeto.
